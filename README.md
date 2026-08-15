@@ -26,7 +26,6 @@
 - 🔐 Interested in **Cybersecurity & Application Security**
 - 🤖 Exploring **Machine Learning**
 - 🗄️ Working with **MySQL** and relational databases
-- 🏦 Currently building **SmartBank** — a full-stack digital banking platform
 - 📚 Always learning new tools and sharpening my skills
 
 ---
@@ -126,29 +125,6 @@
 </div>
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fayaz2222&show_icons=true&theme=radical&hide_border=true&bg_color=FFF7ED&title_color=FF6B6B&icon_color=6f42c1&text_color=333333" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz2222&layout=compact&theme=radical&hide_border=true&bg_color=FFF7ED&title_color=FF6B6B&text_color=333333" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fayaz2222&hide_border=true&background=FFF7ED&stroke=FF6B6B&ring=6f42c1&fire=FBBC05&currStreakLabel=6f42c1&sideLabels=333333&dates=888888" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fayaz2222&hide_border=true&bg_color=FFF7ED&color=6f42c1&line=FF6B6B&point=FBBC05&area=true&area_color=FF6B6B" width="90%" />
-
-</div>
-
-> Stats above are linked to GitHub username `fayaz2222` — let me know if that's not correct and I'll update it.
-
----
-
-<div align="center">
 
 ### 📫 Let's Connect
 
