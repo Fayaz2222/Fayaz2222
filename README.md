@@ -8,9 +8,10 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2E86C1?style=flat-square&logo=googlechrome&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fayaz-kadapa)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fayaz2222.github.io/My-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fayaz-kadapa)
+[![Gmail](https://img.shields.io/badge/Gmail-FBBC05?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kadapafayaz75@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fayaz2222)
 
 </div>
 
@@ -130,14 +131,20 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=2E86C1&icon_color=2E86C1" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=2E86C1" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=fayaz2222&show_icons=true&theme=radical&hide_border=true&bg_color=FFF7ED&title_color=FF6B6B&icon_color=6f42c1&text_color=333333" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fayaz2222&layout=compact&theme=radical&hide_border=true&bg_color=FFF7ED&title_color=FF6B6B&text_color=333333" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=default&hide_border=true&background=FFFFFF&stroke=2E86C1&ring=2E86C1&fire=2E86C1" />
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=fayaz2222&hide_border=true&background=FFF7ED&stroke=FF6B6B&ring=6f42c1&fire=FBBC05&currStreakLabel=6f42c1&sideLabels=333333&dates=888888" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fayaz2222&hide_border=true&bg_color=FFF7ED&color=6f42c1&line=FF6B6B&point=FBBC05&area=true&area_color=FF6B6B" width="90%" />
 
 </div>
 
-> Replace `YOUR_USERNAME` above with your GitHub username to activate these stat cards.
+> Stats above are linked to GitHub username `fayaz2222` — let me know if that's not correct and I'll update it.
 
 ---
 
@@ -147,6 +154,17 @@
 
 Feel free to reach out for collaboration, opportunities, or just a tech chat!
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=2E86C1)
+<a href="https://www.linkedin.com/in/fayaz-kadapa"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:kadapafayaz75@gmail.com"><img src="https://img.shields.io/badge/-Say%20Hi%20on%20Gmail-FBBC05?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://fayaz2222.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/-View%20Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/fayaz2222"><img src="https://img.shields.io/badge/-Follow%20on%20GitHub-6f42c1?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/><br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=fayaz2222&style=for-the-badge&color=FF6B6B&label=Profile+Views)
+
+<br/>
+
+🌈 *Thanks for stopping by — always open to interesting projects and conversations!*
 
 </div>
