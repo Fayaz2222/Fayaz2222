@@ -4,7 +4,7 @@
 
 ### Computer Science Engineering Student · Java Developer · Full-Stack Developer · Cybersecurity Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=600&lines=Building+practical+software+applications;Backend+%7C+Full-Stack+%7C+Cybersecurity;Currently+developing+SmartBank+%F0%9F%8F%A6" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=600&lines=Building+practical+software+applications;Backend+%7C+Full-Stack+%7C+Cybersecurity" alt="Typing SVG" />
 
 <br/>
 
