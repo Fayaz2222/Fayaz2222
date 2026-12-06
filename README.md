@@ -2,9 +2,9 @@
 
 # Hi, I'm Fayaz 👋
 
-### Computer Science Engineering Student · Java Developer · Full-Stack Developer · Cybersecurity Enthusiast
+### Aspiring **Forward Deployed Engineer** · Full-Stack Developer · Java & Spring Boot · AI Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=600&lines=Building+practical+software+applications;Backend+%7C+Full-Stack+%7C+Cybersecurity" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=600&lines=Turning+real-world+problems+into+working+solutions;Backend+%7C+Full-Stack+%7C+AI+%26+Automation;Building+software+that+works+for+its+users" alt="Typing SVG" />
 
 <br/>
 
@@ -20,13 +20,13 @@
 ## 🧭 About Me
 
 - 🎓 Computer Science Engineering student
-- 💻 Focused on **Software Development & Full-Stack Development**
-- ☕ Currently working with **Java & Spring Boot**
-- ⚛️ Building frontend applications with **React**
-- 🔐 Interested in **Cybersecurity & Application Security**
-- 🤖 Exploring **Machine Learning**
-- 🗄️ Working with **MySQL** and relational databases
-- 📚 Always learning new tools and sharpening my skills
+- 🚀 Aspiring **Forward Deployed Engineer**, interested in turning real-world problems into practical, working software
+- 💻 Building full-stack applications with Java, Spring Boot, and React
+- 🔐 Focused on secure systems, including authentication, access control, and application security
+- 🤖 Exploring AI & Machine Learning and how they can solve everyday business problems
+- 🗄️ Working with MySQL and relational databases
+- 🤝 Interested in understanding user needs and delivering solutions that people actually rely on
+- 📚 Always learning, building, and improving
 
 ---
 
@@ -75,7 +75,7 @@
 
 ### 🏦 SmartBank — Digital Banking Platform
 
-*A full-stack digital banking application simulating the core functionality of a modern banking system, focused on secure authentication, customer operations, transaction processing, risk assessment, and bank-officer administration.*
+*A full-stack digital banking application that solves real operational problems in banking: secure customer access, transaction processing, risk checks, and officer-level review workflows.*
 
 </div>
 
@@ -128,7 +128,7 @@
 
 ### 📫 Let's Connect
 
-Feel free to reach out for collaboration, opportunities, or just a tech chat!
+Open to opportunities where I can build practical solutions, work closely with users, and turn technology into real impact.
 
 <a href="https://www.linkedin.com/in/fayaz-kadapa"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:kadapafayaz75@gmail.com"><img src="https://img.shields.io/badge/-Say%20Hi%20on%20Gmail-FBBC05?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -141,6 +141,6 @@ Feel free to reach out for collaboration, opportunities, or just a tech chat!
 
 <br/>
 
-🌈 *Thanks for stopping by — always open to interesting projects and conversations!*
+🌈 *Thanks for stopping by. Always open to interesting projects and conversations!*
 
 </div>
